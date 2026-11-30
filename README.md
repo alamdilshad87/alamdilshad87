@@ -56,9 +56,19 @@ next.js · typescript · graphql · svg
 
 <br/>
 
+### `design`
+
+The other half of the brain. On the Creative Committee at AARUUSH, SRMIST, I helped give a large college festival its look and voice: posters, social creatives and event branding, plus photography, video and VFX on the side.
+
+<a href="https://www.behance.net/alamdilshad87"><img src="./assets/design.svg" width="100%" alt="Design work: posters, social creatives, event branding, photography, video and editorial" /></a>
+
+<sub>full work on <a href="https://www.behance.net/alamdilshad87">behance</a></sub>
+
+<br/>
+
 ### `stack`
 
-<img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,python,fastapi,ts,angular,react,postgres,redis,kafka,docker,git,figma&theme=dark" alt="Java, Spring, C#, .NET, Python, FastAPI, TypeScript, Angular, React, PostgreSQL, Redis, Kafka, Docker, Git, Figma" />
+<img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,python,fastapi,ts,angular,react,postgres,redis,kafka,docker,git,figma,ps,ai,pr&theme=dark&perline=9" alt="Java, Spring, C#, .NET, Python, FastAPI, TypeScript, Angular, React, PostgreSQL, Redis, Kafka, Docker, Git, Figma, Photoshop, Illustrator, Premiere Pro" />
 
 <br/>
 
