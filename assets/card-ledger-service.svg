@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="168" viewBox="0 0 490 168" role="img" aria-label="ledger-service: Double-entry payments ledger for INR wallets. Retries never double-charge. Money never leaks.">
+<style>text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}</style>
+<rect x="0.5" y="0.5" width="489" height="167" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="4" height="167" rx="2" fill="#a78bfa"/>
+<circle cx="466" cy="28" r="4" fill="#a78bfa"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="26" y="36" fill="#8b949e" style="font-size:14px">~/<tspan fill="#e6edf3" style="font-size:19px;font-weight:700">ledger-service</tspan></text>
+<text x="26" y="58" fill="#484f58" style="font-size:12px">java · spring · kafka · postgres</text>
+<text x="26" y="92" fill="#8b949e" style="font-size:13.5px">Double-entry payments ledger for INR wallets.</text>
+<text x="26" y="112" fill="#8b949e" style="font-size:13.5px">Retries never double-charge. Money never leaks.</text>
+<path d="M26 128H464" stroke="#21262d"/>
+<text x="26" y="150" fill="#a78bfa" style="font-size:12.5px">&gt; 150 tx/s  ·  0 dupes across 9,600 retries</text>
+</svg>
