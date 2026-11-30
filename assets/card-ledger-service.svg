@@ -8,5 +8,5 @@
 <text x="26" y="92" fill="#8b949e" style="font-size:13.5px">Double-entry payments ledger for INR wallets.</text>
 <text x="26" y="112" fill="#8b949e" style="font-size:13.5px">Retries never double-charge. Money never leaks.</text>
 <path d="M26 128H464" stroke="#21262d"/>
-<text x="26" y="150" fill="#a78bfa" style="font-size:12.5px">&gt; 150 tx/s  ·  0 dupes across 9,600 retries</text>
+<text x="26" y="150" fill="#a78bfa" style="font-size:12.5px">&gt; 150 tx/s  ·  0 dupes in 9,600 retries  ·  185 tests</text>
 </svg>
