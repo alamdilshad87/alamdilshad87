@@ -1,0 +1,43 @@
+name: Stats card
+
+on:
+  schedule:
+    # Minute 37 is just after midnight in India once a day (18:37 UTC).
+    - cron: "37 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/stats_card.py
+      - .github/workflows/stats-card.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats-card
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Test
+        run: python3 -m unittest discover -s tests
+
+      - name: Draw card
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/stats_card.py stats.svg
+
+      # The card lives alone on the stats branch, replaced each time, so main stays clean.
+      - name: Publish card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          blob=$(git hash-object -w stats.svg)
+          tree=$(printf '100644 blob %s\tstats.svg\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -m "chore: update stats card")
+          git push --force origin "$commit:refs/heads/stats"
