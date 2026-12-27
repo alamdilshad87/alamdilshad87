@@ -19,12 +19,10 @@ def by_repo(**counts):
 def period(commits=0, own_commits=0, private=0):
     return {
         "totalCommitContributions": commits,
-        "totalPullRequestContributions": 0,
         "totalIssueContributions": 0,
         "totalPullRequestReviewContributions": 0,
         "restrictedContributionsCount": private,
         "commitContributionsByRepository": by_repo(alamdilshad87=own_commits, someone=1),
-        "pullRequestContributionsByRepository": [],
         "issueContributionsByRepository": [],
         "pullRequestReviewContributionsByRepository": [],
     }
@@ -41,6 +39,18 @@ def response():
         "merged": {"issueCount": 55},
         "othersOpened": {"issueCount": 40},
         "othersMerged": {"issueCount": 28},
+        "todayOpenedOwn": {"issueCount": 0},
+        "todayOpenedOthers": {"issueCount": 0},
+        "monthOpenedOwn": {"issueCount": 0},
+        "monthOpenedOthers": {"issueCount": 31},
+        "yearOpenedOwn": {"issueCount": 12},
+        "yearOpenedOthers": {"issueCount": 33},
+        "todayMergedOwn": {"issueCount": 0},
+        "todayMergedOthers": {"issueCount": 0},
+        "monthMergedOwn": {"issueCount": 0},
+        "monthMergedOthers": {"issueCount": 21},
+        "yearMergedOwn": {"issueCount": 0},
+        "yearMergedOthers": {"issueCount": 22},
     }
 
 
@@ -56,6 +66,17 @@ class PeriodStarts(unittest.TestCase):
             stats_card.period_starts(after),
             ("2027-01-01T00:00:00+05:30", "2027-01-01T00:00:00+05:30"),
         )
+
+
+class PullSearches(unittest.TestCase):
+    def test_searches_each_period_and_side(self):
+        now = datetime(2026, 12, 27, 20, 26, tzinfo=timezone.utc)
+        lines = stats_card.pull_searches(now).splitlines()
+        self.assertEqual(len(lines), 12)
+        self.assertIn("created:>=2026-12-28T00:00:00+05:30 user:alamdilshad87", lines[0])
+        self.assertIn("merged:>=2026-12-28T00:00:00+05:30 user:alamdilshad87", lines[6])
+        self.assertIn("merged:>=2026-12-01T00:00:00+05:30 -user:alamdilshad87", lines[9])
+        self.assertIn("merged:>=2025-12-28T00:00:00+05:30 user:alamdilshad87", lines[10])
 
 
 class Split(unittest.TestCase):
@@ -75,7 +96,7 @@ class Render(unittest.TestCase):
 
     def test_is_valid_svg_with_the_numbers(self):
         text = [t.strip() for t in ET.fromstring(self.svg).itertext()]
-        for value in ("94", "25", "384", "1,033"):
+        for value in ("94", "25", "384", "1,033", "PRs opened", "31", "33", "PRs merged", "21", "22"):
             self.assertIn(value, text)
 
     def test_shows_india_time(self):
