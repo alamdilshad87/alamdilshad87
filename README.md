@@ -32,6 +32,12 @@ I write backends that have to be right: a ledger that never charges twice, a RAG
 
 <br/>
 
+### `stats`
+
+<img src="https://raw.githubusercontent.com/alamdilshad87/alamdilshad87/stats/stats.svg" width="100%" alt="GitHub activity today, this month and over the past year, in my repos and other people's" />
+
+<br/>
+
 ### `commit-garden`
 
 <table>
