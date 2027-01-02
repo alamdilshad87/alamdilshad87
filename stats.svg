@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="358" viewBox="0 0 1000 358" role="img" aria-label="GitHub activity today, this month and over the past year">
+<style>text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}</style>
+<rect x="0.5" y="0.5" width="999" height="357" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 38H999" stroke="#30363d"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f57"/><circle cx="44" cy="19" r="6" fill="#febc2e"/><circle cx="64" cy="19" r="6" fill="#28c840"/>
+<text x="500" y="24" text-anchor="middle" fill="#8b949e" style="font-size:13px">dilshad@github: ~ $ stats</text>
+<text x="300" y="68" text-anchor="start" fill="#a78bfa" style="font-size:14px;font-weight:700">my repos</text>
+<text x="360" y="92" text-anchor="end" fill="#6e7681" style="font-size:12px">today</text>
+<text x="360" y="122" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="360" y="150" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="360" y="178" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="360" y="206" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="360" y="234" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="460" y="92" text-anchor="end" fill="#6e7681" style="font-size:12px">month</text>
+<text x="460" y="122" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">2</text>
+<text x="460" y="150" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="460" y="178" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="460" y="206" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="460" y="234" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="570" y="92" text-anchor="end" fill="#6e7681" style="font-size:12px">year</text>
+<text x="570" y="122" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">506</text>
+<text x="570" y="150" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">13</text>
+<text x="570" y="178" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">13</text>
+<text x="570" y="206" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="570" y="234" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="670" y="68" text-anchor="start" fill="#3fb950" style="font-size:14px;font-weight:700">other people's repos</text>
+<text x="730" y="92" text-anchor="end" fill="#6e7681" style="font-size:12px">today</text>
+<text x="730" y="122" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">3</text>
+<text x="730" y="150" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="730" y="178" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">4</text>
+<text x="730" y="206" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="730" y="234" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="830" y="92" text-anchor="end" fill="#6e7681" style="font-size:12px">month</text>
+<text x="830" y="122" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">5</text>
+<text x="830" y="150" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">4</text>
+<text x="830" y="178" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">5</text>
+<text x="830" y="206" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="830" y="234" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="940" y="92" text-anchor="end" fill="#6e7681" style="font-size:12px">year</text>
+<text x="940" y="122" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">39</text>
+<text x="940" y="150" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">37</text>
+<text x="940" y="178" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">32</text>
+<text x="940" y="206" text-anchor="end" fill="#e6edf3" style="font-size:15px;font-weight:700">1</text>
+<text x="940" y="234" text-anchor="end" fill="#484f58" style="font-size:15px">0</text>
+<text x="40" y="122" text-anchor="start" fill="#8b949e" style="font-size:14px">commits</text>
+<text x="40" y="150" text-anchor="start" fill="#8b949e" style="font-size:14px">PRs opened</text>
+<text x="40" y="178" text-anchor="start" fill="#8b949e" style="font-size:14px">PRs merged</text>
+<text x="40" y="206" text-anchor="start" fill="#8b949e" style="font-size:14px">issues</text>
+<text x="40" y="234" text-anchor="start" fill="#8b949e" style="font-size:14px">reviews</text>
+<path d="M40 252H960" stroke="#21262d"/>
+<text x="40" y="278" text-anchor="start" fill="#8b949e" style="font-size:14px">private work</text>
+<text x="360" y="278" text-anchor="end" fill="#f0883e" style="font-size:15px;font-weight:700">59</text>
+<text x="460" y="278" text-anchor="end" fill="#f0883e" style="font-size:15px;font-weight:700">68</text>
+<text x="570" y="278" text-anchor="end" fill="#f0883e" style="font-size:15px;font-weight:700">764</text>
+<text x="670" y="278" text-anchor="start" fill="#6e7681" style="font-size:12px">all kinds, counted together</text>
+<path d="M40 296H960" stroke="#21262d"/>
+<text x="40" y="324" text-anchor="start" fill="#e6edf3" style="font-size:13px">all time: 56 PRs opened · 47 merged</text>
+<text x="960" y="324" text-anchor="end" fill="#3fb950" style="font-size:13px">other people's repos: 43 opened · 34 merged</text>
+<text x="40" y="345" text-anchor="start" fill="#6e7681" style="font-size:11px">year = past 12 months · updated 02 Jan 2027, 12:29 IST</text>
+</svg>
